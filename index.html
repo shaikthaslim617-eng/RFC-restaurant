@@ -1,0 +1,910 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RFC (Rehaman Fried Chicken) | Great Taste, Fresh Every Time | Mydukur</title>
+  <meta name="description"
+    content="Welcome to RFC (Rehaman Fried Chicken) in Mydukur, Kadapa. Great Taste, Fresh Every Time! Enjoy crispy fried chicken popcorn, tenders, authentic Hyderabadi dum biryani, stone-baked pizzas, burgers, shawarma, and creamy shakes. Dine-in, Takeaway & 20 KM Delivery. Call 9705559201.">
+  <meta name="keywords"
+    content="RFC, Rehaman Fried Chicken, Mydukur fast food, crispy chicken, KFC style, chicken biryani Kadapa, burger, shawarma, pizza delivery">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/logo/favicon.svg">
+
+  <!-- Google Fonts: Oswald (KFC-Style Headings) and Plus Jakarta Sans (Readable UI) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet">
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- ==========================================================================
+       TOP ANNOUNCEMENT / HOTLINE BAR
+       ========================================================================== -->
+  <div class="top-bar">
+    <div class="container top-bar-content">
+      <div class="top-bar-item">
+        <span class="top-bar-pill">FAST DELIVERY</span>
+        <span>🛵 Home Delivery available up to <strong>20 KM radius</strong> from Mydukur!</span>
+      </div>
+      <div style="display: flex; align-items: center; gap: 20px;">
+        <div class="top-bar-item">
+          <span>🕒 9:00 AM - 10:00 PM Daily</span>
+        </div>
+        <div class="top-bar-item">
+          <span>📍 Near RTC Bus Stand, Mydukur</span>
+        </div>
+        <a href="tel:9705559201" class="top-bar-link">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+            <path
+              d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z">
+            </path>
+          </svg>
+          9705559201
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==========================================================================
+       MAIN STICKY HEADER & NAVBAR
+       ========================================================================== -->
+  <header class="main-header" id="mainHeader">
+    <div class="container">
+      <nav class="navbar">
+        <!-- Logo: Official Hen Logo + Centered Brand Name -->
+        <a href="#home" class="navbar-brand" aria-label="RFC Home">
+          <img src="assets/logo/rfc_official_logo.svg" alt="RFC Official Hen Logo" class="brand-simple-chicken">
+          <div class="brand-text-block">
+            <span class="brand-title-rfc">RFC</span>
+            <span class="brand-subtitle-rfc">REHAMAN FRIED CHICKEN</span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation Links -->
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#about" class="nav-link">About Us</a></li>
+          <li><a href="#menu" class="nav-link">Menu & Prices</a></li>
+          <li><a href="#gallery" class="nav-link">Food Gallery</a></li>
+          <li><a href="#order" class="nav-link" id="navOrderBtn">Order Online</a></li>
+          <li><a href="#location" class="nav-link">Location</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+
+        <!-- Action Buttons -->
+        <div class="nav-actions">
+          <a href="tel:9705559201" class="btn btn-call" title="Call RFC Restaurant">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+              <path
+                d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z">
+              </path>
+            </svg>
+            <span>Call Now</span>
+          </a>
+
+          <!-- Cart Trigger Button -->
+          <button class="cart-toggle-btn" id="cartToggleBtn" aria-label="Open Shopping Cart"
+            onclick="window.openCart()">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="9" cy="21" r="1"></circle>
+              <circle cx="20" cy="21" r="1"></circle>
+              <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+            </svg>
+            <span class="cart-badge cart-badge-count">0</span>
+          </button>
+
+          <!-- Hamburger Button for Mobile -->
+          <button class="hamburger-btn" id="hamburgerBtn" aria-label="Toggle Navigation Menu">
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ==========================================================================
+       HERO SECTION: CENTERED KFC-STYLE WITH STAGE LIGHTING & ANIMATIONS
+       ========================================================================== -->
+  <section class="hero-stage" id="home">
+    <div class="container">
+      <div class="hero-center-box">
+        <!-- Floating Official Hen Mascot Emblem (User's Image 2 Logo) -->
+        <div class="hero-chicken-badge">
+          <img src="assets/logo/rfc_official_logo.svg" alt="RFC Rehaman Fried Chicken Official Logo">
+        </div>
+
+        <!-- BIG CENTERED KFC-STYLE RFC TYPOGRAPHY (From User's Image 1) -->
+        <div class="kfc-title-wrap">
+          <img src="assets/logo/rfc_kfc_wordmark_transparent.png" alt="RFC" class="kfc-hero-rfc-img">
+          <h1 class="sr-only">RFC - Rehaman Fried Chicken</h1>
+        </div>
+
+        <!-- Full Name Banner Flanked by KFC-Style Stripes -->
+        <div class="kfc-full-name-banner">
+          <div class="kfc-stripes-block">
+            <div class="kfc-stripe-bar"></div>
+            <div class="kfc-stripe-bar white"></div>
+            <div class="kfc-stripe-bar"></div>
+          </div>
+          <span class="kfc-full-name-text">REHAMAN FRIED CHICKEN</span>
+          <div class="kfc-stripes-block">
+            <div class="kfc-stripe-bar"></div>
+            <div class="kfc-stripe-bar white"></div>
+            <div class="kfc-stripe-bar"></div>
+          </div>
+        </div>
+
+        <!-- Main Headline -->
+        <h2 class="hero-main-slogan">
+          Great Taste, <span class="text-glow">Fresh Every Time!</span>
+        </h2>
+
+        <p class="hero-description-centered">
+          Welcome to <strong>RFC (Rehaman Fried Chicken)</strong>, Mydukur's favorite fast-food paradise! Savor our
+          golden crispy chicken strips, sizzling popcorn, authentic Hyderabadi dum biryanis, stone-baked pizzas, juicy
+          gourmet burgers, fresh shawarmas, and creamy thick shakes.
+        </p>
+
+        <!-- Centered Action Buttons -->
+        <div class="hero-cta-center">
+          <button class="btn btn-primary" id="orderOnlineHeroBtn">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="9" cy="21" r="1"></circle>
+              <circle cx="20" cy="21" r="1"></circle>
+              <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+            </svg>
+            <span>Order Online Now</span>
+          </button>
+          <a href="#menu" class="btn btn-outline">
+            <span>Explore Menu & Prices</span>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+              <line x1="5" y1="12" x2="19" y2="12"></line>
+              <polyline points="12 5 19 12 12 19"></polyline>
+            </svg>
+          </a>
+          <a href="tel:9705559201" class="btn btn-dark">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path
+                d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z">
+              </path>
+            </svg>
+            <span>Call 9705559201</span>
+          </a>
+        </div>
+
+        <!-- Hero Stage Visual Showcase -->
+        <div class="hero-visual-stage">
+          <!-- Floating Pills -->
+          <div class="stage-floating-pill pill-left">
+            <span class="pill-icon">🍗</span>
+            <div style="text-align: left;">
+              <div class="pill-title">KFC-Style Crunch</div>
+              <div class="pill-desc">100% Fresh Halal Poultry</div>
+            </div>
+          </div>
+
+          <div class="stage-floating-pill pill-right">
+            <span class="pill-icon">🛵</span>
+            <div style="text-align: left;">
+              <div class="pill-title">Doorstep Delivery</div>
+              <div class="pill-desc">Up to 20 KM from Mydukur</div>
+            </div>
+          </div>
+
+          <!-- Master Showcase Image -->
+          <div class="hero-banner-frame">
+            <img src="assets/images/hero_feast.jpg" alt="RFC Rehaman Fried Chicken Feast">
+            <div class="hero-stage-reflection">
+              <div>
+                <div class="hero-stage-caption-title">Lip Licking ..Hmm Flavour</div>
+                <div class="hero-stage-caption-sub">Prepared fresh upon order with secret spices</div>
+              </div>
+              <div>
+                <span class="section-tag" style="background:#FFFFFF; color:var(--primary-red); margin:0;">MYDUKUR
+                  SPECIAL</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Animated Scroll Down Button to Menu -->
+        <div class="hero-scroll-down-wrap">
+          <button type="button" class="hero-scroll-down-btn" onclick="window.scrollToSection('menu')"
+            aria-label="Scroll Down to Menu & Prices">
+            <span class="scroll-down-mouse">
+              <span class="scroll-down-dot"></span>
+            </span>
+            <span>Scroll Down to Menu & Prices</span>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+              <polyline points="6 9 12 15 18 9"></polyline>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       FEATURES STRIP
+       ========================================================================== -->
+  <section class="features-strip">
+    <div class="container">
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="feature-icon-box">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z">
+              </path>
+            </svg>
+          </div>
+          <div>
+            <h4 class="feature-title">Crispy Fried Chicken</h4>
+            <p class="feature-desc">Tender chicken popcorn & strips marinated with original seasonings and fried golden.
+            </p>
+          </div>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon-box">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="12" cy="12" r="10"></circle>
+              <path d="M12 6v6l4 2"></path>
+            </svg>
+          </div>
+          <div>
+            <h4 class="feature-title">Authentic Dum Biryani</h4>
+            <p class="feature-desc">Dum biryani, fry piece, lollipop biryani & mutton biryani prepared with premium
+              basmati rice.</p>
+          </div>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon-box">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="1" y="3" width="15" height="13"></rect>
+              <polygon points="16 8 20 8 23 11 23 16 16 16 16 8"></polygon>
+              <circle cx="5.5" cy="18.5" r="2.5"></circle>
+              <circle cx="18.5" cy="18.5" r="2.5"></circle>
+            </svg>
+          </div>
+          <div>
+            <h4 class="feature-title">20 KM Local Delivery</h4>
+            <p class="feature-desc">Reliable distance-based delivery service covering Mydukur and neighbouring
+              localities.</p>
+          </div>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon-box">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+            </svg>
+          </div>
+          <div>
+            <h4 class="feature-title">Strict Hygiene</h4>
+            <p class="feature-desc">100% clean kitchen practices, fresh oil, and quality-tested ingredients every day.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       ABOUT US SECTION
+       ========================================================================== -->
+  <section class="about-section" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <!-- High-Res Food Photography Collage -->
+        <div class="about-image-collage">
+          <div class="about-img-box tall">
+            <img src="assets/images/chicken_biryani.jpg" alt="RFC Chicken Dum Biryani">
+          </div>
+          <div class="about-img-box">
+            <img src="assets/images/chicken_strips.jpg" alt="RFC Crispy Chicken Strips">
+          </div>
+          <div class="about-img-box">
+            <img src="assets/images/pizza_chicken.jpg" alt="RFC Handcrafted Pizza">
+          </div>
+        </div>
+
+        <!-- Content -->
+        <div class="about-content-box">
+          <div class="section-tag">ABOUT RFC RESTAURANT</div>
+          <h2 class="section-title">The Story of <span class="text-red">Rehaman Fried Chicken</span></h2>
+
+          <p class="about-paragraph">
+            Located conveniently near the <strong>RTC Bus Stand in Mydukur (Kadapa District, Andhra Pradesh)</strong>,
+            <strong>RFC (Rehaman Fried Chicken)</strong> was founded to bring modern, KFC-style crispy fast food and
+            rich royal biryanis together under one roof.
+          </p>
+          <p class="about-paragraph">
+            Whether you crave a crunchy bucket of seasoned chicken tenders, an aromatic pot of slow-cooked dum biryani,
+            a stone-baked cheesy pizza, or a cold thick shake, our kitchen cooks each order fresh with authentic
+            ingredients and uncompromising hygiene.
+          </p>
+
+          <div class="about-perks-list">
+            <div class="about-perk-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+              <span>100% Halal Poultry & Quality Meats</span>
+            </div>
+            <div class="about-perk-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+              <span>Royal Hyderabadi Dum Biryani</span>
+            </div>
+            <div class="about-perk-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+              <span>Speedy Takeaway Packaging</span>
+            </div>
+            <div class="about-perk-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+              <span>Local Delivery up to 20 KM</span>
+            </div>
+          </div>
+
+          <div class="about-contact-highlight">
+            <div style="font-size: 2rem;">📍</div>
+            <div>
+              <div class="about-highlight-title">VISIT US IN MYDUKUR</div>
+              <div class="about-highlight-sub">Near RTC Bus Stand, Mydukur, Kadapa District, AP – 516172 | Call:
+                <strong>9705559201</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       COMPLETE MENU SECTION
+       ========================================================================== -->
+  <section class="menu-section" id="menu">
+    <div class="container">
+      <div class="text-center">
+        <div class="section-tag">EXPLORE OUR COMPLETE MENU</div>
+        <h2 class="section-title">Our <span class="text-red">Menu & Prices</span></h2>
+        <p class="section-subtitle">
+          Prices and items are accurately preserved from our official restaurant menu. Browse by category, filter pure
+          veg or non-veg, and order online!
+        </p>
+      </div>
+
+      <!-- Controls: Search & Diet Filters -->
+      <div class="menu-controls">
+        <div class="menu-search-filter-row">
+          <!-- Search Box -->
+          <div class="search-box-wrapper">
+            <svg class="search-icon-pos" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+            <input type="text" id="menuSearchInput" placeholder="Search by dish name, item number (#57), or category..."
+              aria-label="Search menu items">
+          </div>
+
+          <!-- Veg / Non-Veg Toggle -->
+          <div class="dietary-filter-group">
+            <button class="diet-filter-btn active" data-diet="all">All Items</button>
+            <button class="diet-filter-btn" data-diet="veg">
+              <span class="diet-indicator-dot dot-veg"></span> Pure Veg
+            </button>
+            <button class="diet-filter-btn" data-diet="non-veg">
+              <span class="diet-indicator-dot dot-nonveg"></span> Non-Veg
+            </button>
+          </div>
+        </div>
+
+        <!-- Category Pills Navigation -->
+        <div class="category-pills-nav" id="categoryPills">
+          <button class="category-pill-btn active" data-category="all">🍽️ All Categories</button>
+          <button class="category-pill-btn" data-category="strips-popcorn">🍗 PopCorn & Strips</button>
+          <button class="category-pill-btn" data-category="fries">🍟 French Fries</button>
+          <button class="category-pill-btn" data-category="veg-burgers">🍔 Veg Burgers</button>
+          <button class="category-pill-btn" data-category="chicken-burgers">🍔 Chicken Burgers</button>
+          <button class="category-pill-btn" data-category="veg-wraps">🌯 Veg Wraps</button>
+          <button class="category-pill-btn" data-category="chicken-wraps">🌯 Shawarma & Chicken Wraps</button>
+          <button class="category-pill-btn" data-category="veg-sandwiches">🥪 Veg Sandwiches</button>
+          <button class="category-pill-btn" data-category="chicken-sandwiches">🥪 Chicken Sandwiches</button>
+          <button class="category-pill-btn" data-category="veg-biryani">🍚 Veg Biryani</button>
+          <button class="category-pill-btn" data-category="chicken-biryani">🍚 Chicken & Mutton Biryani</button>
+          <button class="category-pill-btn" data-category="veg-pizzas">🍕 Veg Pizzas</button>
+          <button class="category-pill-btn" data-category="chicken-pizzas">🍕 Chicken Pizzas</button>
+          <button class="category-pill-btn" data-category="chinese">🥢 Chinese Starters</button>
+          <button class="category-pill-btn" data-category="fried-rice">🍚 Fried Rice & Paneer</button>
+          <button class="category-pill-btn" data-category="curries-rotis">🥘 Curries & Rotis</button>
+          <button class="category-pill-btn" data-category="ice-creams">🍨 Ice Creams</button>
+          <button class="category-pill-btn" data-category="milkshakes">🥤 Milk Shakes</button>
+          <button class="category-pill-btn" data-category="soft-drinks">🥤 Soft Drinks</button>
+        </div>
+      </div>
+
+      <!-- Menu Grid -->
+      <div class="menu-grid" id="menuGrid">
+        <!-- Rendered dynamically by script.js -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       FOOD PHOTOGRAPHY GALLERY (CLEAN BROWSER PHOTOS ONLY)
+       ========================================================================== -->
+  <section class="gallery-section" id="gallery">
+    <div class="container">
+      <div class="text-center">
+        <div class="section-tag">TASTE THE PERFECTION</div>
+        <h2 class="section-title">Food <span class="text-red">Photography Gallery</span></h2>
+        <p class="section-subtitle">
+          Take a look at our mouth-watering fried chicken, royal biryanis, gourmet burgers, and artisan pizzas. Click on
+          any picture to view full screen.
+        </p>
+
+        <!-- Gallery Tabs -->
+        <div class="gallery-filter-tabs">
+          <button class="gallery-tab-btn active" data-filter="all">All Cravings</button>
+          <button class="gallery-tab-btn" data-filter="chicken">🍗 Crispy Chicken</button>
+          <button class="gallery-tab-btn" data-filter="biryani">🍚 Dum Biryani</button>
+          <button class="gallery-tab-btn" data-filter="burgers-pizza">🍔 Burgers & Pizzas</button>
+        </div>
+      </div>
+
+      <div class="gallery-grid" id="galleryGrid">
+        <!-- Rendered dynamically by script.js -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       LOCATION & CONTACT SECTION
+       ========================================================================== -->
+  <section class="contact-section" id="location">
+    <div class="container">
+      <div class="text-center" style="margin-bottom: 40px;">
+        <div class="section-tag">FIND RFC IN MYDUKUR</div>
+        <h2 class="section-title">Visit Us or <span class="text-red">Get in Touch</span></h2>
+        <p class="section-subtitle">
+          We are located right near the RTC Bus Stand in Mydukur. Dine-in with family, pick up your takeaway, or order
+          home delivery within 20 km!
+        </p>
+      </div>
+
+      <div class="contact-grid">
+        <!-- Left: Details & Map -->
+        <div class="contact-info-panel">
+          <div class="contact-card-box">
+            <!-- Restaurant Name & Phone -->
+            <div class="contact-detail-row">
+              <div class="contact-icon-bubble">📞</div>
+              <div>
+                <h4 class="contact-detail-title">Phone & Orders</h4>
+                <div class="contact-detail-val">
+                  <a href="tel:9705559201">9705559201</a> (Primary Order Hotline)<br>
+                  <span style="font-size:0.85rem; color:var(--text-muted);">Additional lines: 8008897881,
+                    8106054699</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Address & Landmark -->
+            <div class="contact-detail-row">
+              <div class="contact-icon-bubble">📍</div>
+              <div>
+                <h4 class="contact-detail-title">Address & Landmark</h4>
+                <div class="contact-detail-val">
+                  <strong>RFC (Rehaman Fried Chicken)</strong><br>
+                  Near RTC Bus Stand, Mydukur,<br>
+                  Kadapa District, Andhra Pradesh – 516172, India.
+                </div>
+              </div>
+            </div>
+
+            <!-- Hours & Radius -->
+            <div class="contact-detail-row">
+              <div class="contact-icon-bubble">🕒</div>
+              <div>
+                <h4 class="contact-detail-title">Opening Hours & Delivery Radius</h4>
+                <div class="contact-detail-val">
+                  <strong>9:00 AM to 10:00 PM</strong> (Open 7 Days a Week)<br>
+                  <span style="color:var(--primary-red); font-weight:700;">🛵 Delivery available up to 20 km
+                    radius</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Action Buttons -->
+            <div style="display: flex; gap: 12px; margin-top: 20px; flex-wrap: wrap;">
+              <a href="tel:9705559201" class="btn btn-primary" style="flex: 1;">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path
+                    d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z">
+                  </path>
+                </svg>
+                <span>Call 9705559201</span>
+              </a>
+              <a href="https://maps.google.com/?q=Near+RTC+Bus+Stand+Mydukur+Kadapa+District+Andhra+Pradesh+516172"
+                target="_blank" rel="noopener noreferrer" class="btn btn-outline" style="flex: 1;">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <polygon points="3 11 22 2 13 21 11 13 3 11"></polygon>
+                </svg>
+                <span>Get Directions</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Embedded Map -->
+          <div class="map-container">
+            <iframe title="RFC Location near RTC Bus Stand Mydukur"
+              src="https://maps.google.com/maps?q=RTC+Bus+Stand,+Mydukur,+Andhra+Pradesh+516172&t=&z=15&ie=UTF8&iwloc=&output=embed"
+              loading="lazy" allowfullscreen>
+            </iframe>
+          </div>
+        </div>
+
+        <!-- Right: Inquiry Form -->
+        <div class="inquiry-form-card" id="contact">
+          <h3>Send Us a Message or Feedback</h3>
+          <p>Have questions about party orders, catering, or today's specials? Let us know below.</p>
+
+          <form id="contactInquiryForm">
+            <div class="form-group">
+              <label for="inqName">Your Name *</label>
+              <input type="text" id="inqName" placeholder="Enter your full name" required>
+            </div>
+
+            <div class="form-group">
+              <label for="inqPhone">Phone Number *</label>
+              <input type="tel" id="inqPhone" placeholder="10-digit mobile number" required>
+            </div>
+
+            <div class="form-group">
+              <label for="inqTopic">Inquiry Type</label>
+              <select id="inqTopic">
+                <option value="General Inquiry">General Question</option>
+                <option value="Bulk / Party Order">Party / Family Bulk Order</option>
+                <option value="Delivery Radius Check">Delivery Availability</option>
+                <option value="Feedback">Feedback / Suggestions</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="inqMessage">Message / Questions</label>
+              <textarea id="inqMessage" rows="4" placeholder="How can we help you?"></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary" style="width: 100%; padding: 13px;">
+              <span>Submit Message</span>
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       FOOTER
+       ========================================================================== -->
+  <footer class="main-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <!-- Col 1: Brand Info -->
+        <div class="footer-brand-info">
+          <div style="display:flex; align-items:center; gap:10px; margin-bottom:12px;">
+            <img src="assets/logo/rfc_official_logo.svg" alt="RFC Official Logo"
+              style="height: 52px; width: 52px; border-radius: 50%;">
+            <div>
+              <div
+                style="font-family:var(--font-kfc); font-size:1.8rem; font-weight:900; color:var(--primary-red-bright); line-height:0.95;">
+                RFC</div>
+              <div style="font-family:var(--font-kfc); font-size:0.75rem; letter-spacing:1px; color:#FFF;">REHAMAN FRIED
+                CHICKEN</div>
+            </div>
+          </div>
+          <p>
+            <strong>RFC (Rehaman Fried Chicken)</strong> is a premier fast-food destination located Near RTC Bus Stand,
+            Mydukur, Andhra Pradesh. Lip Licking ..Hmm Flavour with 100% fresh ingredients.
+          </p>
+          <div style="font-size: 0.95rem; color: #FFF; font-weight: 700;">
+            📞 9705559201 | 8008897881
+          </div>
+        </div>
+
+        <!-- Col 2: Navigation -->
+        <div class="footer-column">
+          <h4>Navigation</h4>
+          <ul class="footer-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#menu">Menu & Prices</a></li>
+            <li><a href="#gallery">Food Gallery</a></li>
+            <li><a href="#location">Find Location</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 3: Popular Cravings -->
+        <div class="footer-column">
+          <h4>Popular Cravings</h4>
+          <ul class="footer-links">
+            <li><a href="#menu">Chicken Dum Biryani</a></li>
+            <li><a href="#menu">Crispy Chicken Popcorn</a></li>
+            <li><a href="#menu">Crispy Chicken Strips</a></li>
+            <li><a href="#menu">Handcrafted Pizzas</a></li>
+            <li><a href="#menu">Chicken Shawarma</a></li>
+            <li><a href="#menu">Thick Milkshakes</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 4: Store Info -->
+        <div class="footer-column">
+          <h4>Store Hours & Area</h4>
+          <div style="color: #A0AEC0; font-size: 0.92rem; line-height: 1.6;">
+            <p><strong>Everyday:</strong> 9:00 AM - 10:00 PM</p>
+            <p style="margin-top: 8px;"><strong>Delivery Radius:</strong> Up to 20 km from Mydukur RTC Bus Stand.</p>
+            <p style="margin-top: 8px; color: var(--accent-gold);"><strong>Payment:</strong> Cash on Delivery, UPI /
+              Google Pay.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>
+          &copy; 2026 RFC (Rehaman Fried Chicken). All Rights Reserved. Built as a standalone static restaurant website.
+        </div>
+        <div style="font-size: 0.8rem; color: #718096;">
+          Ready for GitHub Pages deployment
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==========================================================================
+       CART SLIDE-OVER DRAWER
+       ========================================================================== -->
+  <div class="cart-drawer-overlay" id="cartDrawerOverlay" onclick="window.closeCart()"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Shopping Cart Drawer">
+    <!-- Header -->
+    <div class="cart-header">
+      <div class="cart-header-title">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+          <circle cx="9" cy="21" r="1"></circle>
+          <circle cx="20" cy="21" r="1"></circle>
+          <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+        </svg>
+        <span>Your Order Cart (<span class="cart-badge-count">0</span>)</span>
+      </div>
+      <button class="cart-close-btn" id="cartCloseBtn" aria-label="Close cart" onclick="window.closeCart()">✕</button>
+    </div>
+
+    <!-- Body -->
+    <div class="cart-body">
+      <!-- Empty state -->
+      <div class="cart-empty-message" id="cartEmptyMsg">
+        <svg width="52" height="52" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+          <circle cx="9" cy="21" r="1"></circle>
+          <circle cx="20" cy="21" r="1"></circle>
+          <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+        </svg>
+        <h4>Your cart is empty!</h4>
+        <p>Explore our menu and add crispy chicken, pizzas, burgers, or dum biryanis to get started.</p>
+      </div>
+
+      <!-- Items list -->
+      <div class="cart-items-list" id="cartItemsList"></div>
+
+      <!-- Order Options -->
+      <div class="order-config-section">
+        <label style="font-weight: 700; font-size: 0.9rem; margin-bottom: 8px; display: block;">Select Fulfillment
+          Method:</label>
+        <div class="order-type-tabs">
+          <button type="button" class="order-type-btn active" data-order-type="takeaway">
+            🥡 Takeaway (₹0 Fee)
+          </button>
+          <button type="button" class="order-type-btn" data-order-type="delivery">
+            🛵 Delivery (Within 20km)
+          </button>
+        </div>
+
+        <!-- Customer Name & Phone -->
+        <div class="form-group">
+          <label for="custName">Your Name *</label>
+          <input type="text" id="custName" placeholder="Enter full name" required>
+        </div>
+
+        <div class="form-group">
+          <label for="custPhone">Phone Number *</label>
+          <input type="tel" id="custPhone" placeholder="10-digit mobile number" required>
+        </div>
+
+        <!-- Distance & Address for Delivery -->
+        <div id="deliveryDistanceGroup" style="display: none;">
+          <div class="form-group">
+            <label for="deliveryDistanceInput">Approx Distance from Mydukur RTC Stand (km) *</label>
+            <input type="number" id="deliveryDistanceInput" min="0.5" max="30" step="0.5" value="3">
+            <div id="distanceStatusMsg" class="distance-status valid">
+              ✓ Within 20 km radius! Estimated delivery charge: ₹40 (3 km)
+            </div>
+          </div>
+        </div>
+
+        <div id="deliveryAddressGroup" style="display: none;">
+          <div class="form-group">
+            <label for="custAddress">Delivery Address & Landmark *</label>
+            <textarea id="custAddress" rows="2"
+              placeholder="House/Flat No., Street, Landmark in or around Mydukur"></textarea>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="custNotes">Cooking / Packing Instructions (Optional)</label>
+          <input type="text" id="custNotes" placeholder="e.g. Less spicy, extra tissues">
+        </div>
+
+        <!-- Payment Method -->
+        <div class="form-group">
+          <label>Payment Method:</label>
+          <div class="payment-methods-box">
+            <label class="payment-method-card">
+              <input type="radio" name="paymentMethod" value="COD" checked>
+              <div>
+                <strong>Cash on Delivery / Pay on Pickup</strong>
+                <div style="font-size:0.78rem; color:var(--text-muted);">Pay directly in cash when your food arrives.
+                </div>
+              </div>
+            </label>
+            <label class="payment-method-card">
+              <input type="radio" name="paymentMethod" value="UPI">
+              <div>
+                <strong>UPI / Google Pay / PhonePe</strong>
+                <div style="font-size:0.78rem; color:var(--text-muted);">Pay via UPI QR code upon delivery or at
+                  counter.</div>
+              </div>
+            </label>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Footer / Calculation -->
+    <div class="cart-footer">
+      <div class="order-calc-row">
+        <span>Items Subtotal:</span>
+        <strong id="cartSubtotal">₹0</strong>
+      </div>
+      <div class="order-calc-row" id="cartDeliveryRow" style="display: none;">
+        <span>Delivery Fee (Distance-based):</span>
+        <strong id="cartDeliveryFee">₹0</strong>
+      </div>
+      <div class="order-calc-row total">
+        <span>Total Payable:</span>
+        <span class="total-amount" id="cartTotal">₹0</span>
+      </div>
+
+      <button class="btn btn-primary cart-submit-btn" id="cartSubmitBtn" disabled>
+        <span>Review & Confirm Order</span>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+          <line x1="5" y1="12" x2="19" y2="12"></line>
+          <polyline points="12 5 19 12 12 19"></polyline>
+        </svg>
+      </button>
+    </div>
+  </aside>
+
+  <!-- ==========================================================================
+       REVIEW ORDER MODAL
+       ========================================================================== -->
+  <div class="modal-overlay" id="reviewModal" onclick="if(event.target===this)window.closeReviewModal()">
+    <div class="modal-box">
+      <div class="modal-header">
+        <h3 class="modal-title">Review Your Order Details</h3>
+        <button class="modal-close-btn" id="reviewModalClose" aria-label="Close review modal"
+          onclick="window.closeReviewModal()">✕</button>
+      </div>
+      <div class="modal-content-body">
+        <div id="reviewDetailsBox"></div>
+
+        <p style="font-size: 0.88rem; color: var(--text-secondary); margin-bottom: 16px;">
+          Choose how you would like to submit your order to <strong>RFC (Rehaman Fried Chicken)</strong>:
+        </p>
+
+        <div style="display: flex; flex-direction: column; gap: 12px;">
+          <!-- Option 1: WhatsApp Submission (Instant Direct to Restaurant Owner) -->
+          <button class="btn btn-primary" id="confirmWhatsAppBtn"
+            style="background-color: #25D366; border-color: #25D366; font-size: 1.05rem; padding: 14px 20px;">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
+              <path
+                d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0 0 12.04 2zm.01 18.06c-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.156 8.156 0 0 1-1.25-4.29c0-4.52 3.68-8.2 8.21-8.2 2.19 0 4.25.85 5.8 2.4 1.55 1.55 2.41 3.61 2.41 5.8 0 4.52-3.68 8.2-8.2 8.2zm4.51-6.15c-.25-.12-1.46-.72-1.69-.81-.23-.08-.39-.12-.56.12-.17.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.24-1.47-1.39-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.14.17-.25.25-.41.08-.17.04-.31-.02-.43s-.56-1.34-.76-1.84c-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.44.06-.66.31-.23.25-.88.86-.88 2.1 0 1.24.9 2.44 1.03 2.61.12.17 1.77 2.7 4.29 3.79.6.26 1.07.41 1.43.53.6.19 1.15.16 1.58.1.48-.07 1.46-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.07-.1-.23-.17-.48-.29z" />
+            </svg>
+            <span>📱 Send Order & Bill to Owner (WhatsApp: 9705559201)</span>
+          </button>
+
+          <!-- Option 2: Send via SMS -->
+          <button class="btn btn-outline" id="confirmSmsBtn" style="padding: 12px 18px;">
+            <span>💬 Send Order via Direct SMS to 9705559201</span>
+          </button>
+
+          <!-- Option 3: Direct Website Order Receipt -->
+          <button class="btn btn-dark" id="confirmDirectOrderBtn" style="padding: 12px 18px;">
+            <span>✅ Confirm Direct Order Receipt</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==========================================================================
+       ORDER RECEIPT & INTEGRATION MODAL
+       ========================================================================== -->
+  <div class="modal-overlay" id="receiptModal" onclick="if(event.target===this)window.closeReceiptAndClearCart()">
+    <div class="modal-box">
+      <div class="modal-header">
+        <h3 class="modal-title">RFC Order Confirmation</h3>
+        <button class="modal-close-btn" id="receiptModalClose" aria-label="Close receipt modal"
+          onclick="window.closeReceiptAndClearCart()">✕</button>
+      </div>
+      <div class="modal-content-body">
+        <div id="receiptContentBox"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==========================================================================
+       LIGHTBOX MODAL FOR GALLERY
+       ========================================================================== -->
+  <div class="lightbox-modal" id="lightboxModal" aria-label="High Resolution Image Viewer"
+    onclick="if(event.target===this)window.closeLightbox()">
+    <div class="lightbox-header">
+      <div class="lightbox-counter" id="lightboxCounter">1 / 10</div>
+      <button class="cart-close-btn" id="lightboxClose" aria-label="Close lightbox"
+        onclick="window.closeLightbox()">✕</button>
+    </div>
+    <div class="lightbox-body">
+      <button class="lightbox-nav-btn prev" id="lightboxPrev" aria-label="Previous image">&#10094;</button>
+      <img src="" alt="High resolution food preview" class="lightbox-img" id="lightboxImg">
+      <button class="lightbox-nav-btn next" id="lightboxNext" aria-label="Next image">&#10095;</button>
+    </div>
+    <div class="lightbox-caption" id="lightboxCaption"></div>
+  </div>
+
+  <!-- ==========================================================================
+       FLOATING ACTIONS & TOAST
+       ========================================================================== -->
+  <div class="toast-container" id="toastContainer"></div>
+
+  <!-- Floating Mobile Cart Pill -->
+  <button class="floating-order-pill cart-toggle-btn" id="floatingCartBtn" aria-label="View Floating Cart"
+    onclick="window.openCart()">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+      <circle cx="9" cy="21" r="1"></circle>
+      <circle cx="20" cy="21" r="1"></circle>
+      <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+    </svg>
+    <span>Cart (<span class="cart-badge-count">0</span>) • Order Now</span>
+  </button>
+
+  <!-- Main JavaScript File -->
+  <script src="script.js"></script>
+</body>
+
+</html>
