@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 120" width="420" height="120">
+  <defs>
+    <linearGradient id="kfcRedGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E51837" />
+      <stop offset="100%" stop-color="#AA0B22" />
+    </linearGradient>
+    <linearGradient id="goldAccent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFD200" />
+      <stop offset="100%" stop-color="#F7971E" />
+    </linearGradient>
+    <filter id="neonGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#E51837" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+
+  <!-- Left Side: Sleek Modern Chicken Badge -->
+  <g transform="translate(10, 10)">
+    <circle cx="50" cy="50" r="48" fill="#FFFFFF" stroke="#E51837" stroke-width="3" filter="url(#neonGlow)"/>
+    <circle cx="50" cy="50" r="43" fill="url(#kfcRedGrad)"/>
+    
+    <!-- Minimalist Chicken Head Vector -->
+    <g fill="#FFFFFF" transform="translate(16, 13) scale(0.68)">
+      <!-- Comb -->
+      <path d="M48 10 C48 5, 54 2, 58 6 C62 4, 68 8, 66 14 C70 14, 73 19, 69 24 C64 24, 60 21, 56 21 C52 16, 48 14, 48 10 Z"/>
+      <!-- Body/Neck -->
+      <path d="M54 22 C42 22, 34 30, 32 40 C30 52, 34 68, 50 82 C64 82, 70 70, 72 58 C74 44, 68 32, 58 24 Z"/>
+      <!-- Beak -->
+      <polygon points="32,36 18,43 32,48" fill="url(#goldAccent)"/>
+      <!-- Eye -->
+      <circle cx="42" cy="34" r="3" fill="#AA0B22"/>
+      <circle cx="43" cy="33" r="1" fill="#FFFFFF"/>
+      <!-- Wattle -->
+      <path d="M34 50 C28 50, 26 58, 30 62 C34 65, 38 60, 36 52 Z" fill="#FF4757"/>
+    </g>
+  </g>
+
+  <!-- Center / Right Typography: KFC STYLE BOLD CONDENSED -->
+  <g transform="translate(125, 10)">
+    <!-- Main Big RFC letters -->
+    <text x="0" y="62" font-family="'Impact', 'Arial Black', 'Oswald', sans-serif" font-weight="900" font-size="68" fill="url(#kfcRedGrad)" letter-spacing="1" font-style="italic">RFC</text>
+    
+    <!-- Three KFC-style red decorative stripes -->
+    <rect x="150" y="16" width="6" height="42" fill="#E51837" rx="1.5" transform="skewX(-14)"/>
+    <rect x="162" y="16" width="6" height="42" fill="#181A1B" rx="1.5" transform="skewX(-14)"/>
+    <rect x="174" y="16" width="6" height="42" fill="#E51837" rx="1.5" transform="skewX(-14)"/>
+
+    <!-- Full Name: REHAMAN FRIED CHICKEN in bold banner -->
+    <rect x="0" y="74" width="280" height="24" rx="4" fill="#181A1B"/>
+    <text x="140" y="91" font-family="'Impact', 'Oswald', sans-serif" font-weight="700" font-size="14.5" fill="#FFFFFF" letter-spacing="2.5" text-anchor="middle">REHAMAN FRIED CHICKEN</text>
+
+    <!-- Tagline below banner -->
+    <text x="140" y="110" font-family="'Segoe UI', sans-serif" font-weight="800" font-size="9" fill="#E51837" letter-spacing="3" text-anchor="middle">LIP LICKING ..HMM FLAVOUR • MYDUKUR</text>
+  </g>
+</svg>

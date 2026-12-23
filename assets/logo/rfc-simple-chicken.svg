@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100">
+  <defs>
+    <linearGradient id="redGlow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E51837" />
+      <stop offset="100%" stop-color="#A50A20" />
+    </linearGradient>
+  </defs>
+  <!-- Background Circle with subtle ring -->
+  <circle cx="50" cy="50" r="48" fill="#FFFFFF" stroke="#E51837" stroke-width="4"/>
+  <circle cx="50" cy="50" r="43" fill="url(#redGlow)"/>
+
+  <!-- Simple, Elegant Minimalist Chicken Silhouette in Pure White -->
+  <g fill="#FFFFFF" transform="translate(15, 12) scale(0.7)">
+    <!-- Rooster Comb -->
+    <path d="M48 10 C48 5, 54 2, 58 6 C62 4, 68 8, 66 14 C70 14, 73 19, 69 24 C64 24, 60 21, 56 21 C52 16, 48 14, 48 10 Z"/>
+    <!-- Head & Neck Curve -->
+    <path d="M54 22 C42 22, 34 30, 32 40 C30 52, 34 68, 50 82 C64 82, 70 70, 72 58 C74 44, 68 32, 58 24 Z"/>
+    <!-- Beak -->
+    <polygon points="32,36 18,43 32,48" fill="#FFC83B"/>
+    <!-- Eye cutout -->
+    <circle cx="42" cy="34" r="3" fill="#A50A20"/>
+    <circle cx="43" cy="33" r="1" fill="#FFFFFF"/>
+    <!-- Wattle -->
+    <path d="M34 50 C28 50, 26 58, 30 62 C34 65, 38 60, 36 52 Z" fill="#FF4757"/>
+    <!-- Chest / Wing Minimal Slash -->
+    <path d="M46 54 C54 58, 58 68, 54 76" stroke="rgba(255,255,255,0.4)" stroke-width="3" stroke-linecap="round" fill="none"/>
+  </g>
+</svg>
